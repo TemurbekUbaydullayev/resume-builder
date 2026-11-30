@@ -1,3 +1,7 @@
+using ResumeBuilder.Domain.Enums;
+
+namespace ResumeBuilder.Domain.Entities;
+
 public class User
 {
     public Guid Id { get; set; }
@@ -5,6 +9,7 @@ public class User
     public string Email { get; set; } = null!;
     public string FirstName { get; set; } = null!;
     public string LastName { get; set; } = null!;
-    public UserRole Role { get; set; }
+    
+    public UserRole Role { get; set; } = UserRole.User;
     public DateTime CreatedAt { get; set; }
 }

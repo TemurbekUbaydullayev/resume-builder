@@ -1,0 +1,2 @@
+namespace ResumeBuilder.Domain.Entities;
+

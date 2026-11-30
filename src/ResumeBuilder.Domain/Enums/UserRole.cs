@@ -1,5 +1,7 @@
+namespace ResumeBuilder.Domain.Enums;
+
 public enum UserRole
 {
-    User - 1,
-    Admin
+    User = 1,
+    Admin = 2
 }
