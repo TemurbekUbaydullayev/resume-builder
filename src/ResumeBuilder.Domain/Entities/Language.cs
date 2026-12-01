@@ -1,0 +1,11 @@
+namespace ResumeBuilder.Domain.Entities;
+
+public class Language
+{
+    public Guid Id { get; set; }
+    public Guid ResumeId { get; set; }
+    public string Name { get; set; } = string.Empty;
+    public string? Proficiency { get; set; }
+
+    public Resume Resume { get; set; } = null!;
+}
